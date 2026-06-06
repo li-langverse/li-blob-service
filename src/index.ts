@@ -1,2 +1,4 @@
-/** li-blob-service — WP-010 scaffold */
-export const SERVICE_NAME = "li-blob-service" as const;
+export { BlobByteStore } from "./store.js";
+export { InMemoryMetadataStore, insertBlobObjectSql, type BlobObjectRecord, type MetadataStore } from "./metadata.js";
+export { signPresign, verifyPresign, presignSecret, newBlobId } from "./presign.js";
+export { createBlobRouter, type BlobServiceDeps } from "./server.js";
